@@ -1,3 +1,5 @@
+> **This repository is no longer maintained.** It has been archived and receives no updates or security fixes. To build a Shopify app in PHP, use the [shopify-app-php](https://github.com/Shopify/shopify-app-php) package instead.
+
 # Shopify App Template - PHP
 
 This is a template for building a [Shopify app](https://shopify.dev/docs/apps/getting-started) using PHP and React. It contains the basics for building a Shopify app.
